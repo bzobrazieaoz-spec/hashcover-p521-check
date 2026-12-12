@@ -1,0 +1,60 @@
+﻿  доля 100% | taproot              154 vB |   6493.5 в блок |    16.04 дней
+  доля 100% | shrincs_stateful     298 vB |   3355.7 в блок |    31.04 дней
+  доля 100% | shrincs_stateless   1605 vB |    623.1 в блок |   167.19 дней
+
+=== stateless против Taproot при полном блоке: 10.4x медленнее ===
+{
+  "ratios": {
+    "stateless_SHRINCS / P-521 sig (заявлено 29x)": 43.765151515151516,
+    "stateless_SHRINCS / гибрид P-521+secp (заявлено 20x)": 29.474489795918366,
+    "P-521 / Schnorr (заявлено 2x)": 2.0625,
+    "гибрид P-521 / Schnorr (заявлено 3x)": 3.0625,
+    "stateful SHRINCS / P-521 (min)": 4.151515151515151,
+    "stateful SHRINCS / stateless (min)": 0.09485892331660031
+  },
+  "migration": [
+    {
+      "space_share": 0.25,
+      "scheme": "taproot",
+      "vbytes": 154,
+      "spends_per_block": 1623.4,
+      "days": 64.17
+    },
+    {
+      "space_share": 0.25,
+      "scheme": "shrincs_stateful",
+      "vbytes": 298,
+      "spends_per_block": 838.9,
+      "days": 124.17
+    },
+    {
+      "space_share": 0.25,
+      "scheme": "shrincs_stateless",
+      "vbytes": 1605,
+      "spends_per_block": 155.8,
+      "days": 668.75
+    },
+    {
+      "space_share": 1.0,
+      "scheme": "taproot",
+      "vbytes": 154,
+      "spends_per_block": 6493.5,
+      "days": 16.04
+    },
+    {
+      "space_share": 1.0,
+      "scheme": "shrincs_stateful",
+      "vbytes": 298,
+      "spends_per_block": 3355.7,
+      "days": 31.04
+    },
+    {
+      "space_share": 1.0,
+      "scheme": "shrincs_stateless",
+      "vbytes": 1605,
+      "spends_per_block": 623.1,
+      "days": 167.19
+    }
+  ],
+  "slowdown_full_block": 10.42153654355618
+}
